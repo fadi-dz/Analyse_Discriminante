@@ -52,4 +52,5 @@ print(model.predict(X_new))
 
 ## Author
 Name: Fadi Djouadi
-Field : RSD
+
+specialty: RSD
