@@ -28,8 +28,8 @@ discriminant score plot, and predict new observations.
 ## Installation and Usage
 
 ```bash
-git clone https://github.com/USERNAME/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/fadi-dz/Analyse_Discriminante.git
+cd Analyse_Discriminante
 
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
