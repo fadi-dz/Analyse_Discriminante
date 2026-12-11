@@ -1,4 +1,4 @@
-# Discriminant Analysis (Fisher) - TP Analyse
+# Discriminant Analysis (Fisher) - Project Analyse
 
 ## Description
 A from-scratch implementation of Linear Discriminant Analysis (Fisher) using numpy,
